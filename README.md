@@ -1,8 +1,8 @@
 # O seu Jarvis ê¢â¬â degrau 2 de "Do chat ao agente" (ARCKHê Learning v7.2)
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -43,6 +43,6 @@ ConteêÂºdo aberto e gratuito êÂ· [ARCKHê AI](https://ARCKHê AI)
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
