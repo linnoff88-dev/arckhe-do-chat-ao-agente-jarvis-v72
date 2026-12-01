@@ -201,7 +201,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso INTELECTO: canais de comunicaçêo", "href": "https://linnoff88-dev.github.io/ "icone": "enviar" },
+        { "t": "Curso INTELECTO: canais de comunicaçêo", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "enviar" },
         { "t": "Bots do Telegram (documentaçêo oficial)", "href": "https://core.telegram.org/bots", "icone": "chat" }
       ]
     }

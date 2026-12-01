@@ -226,8 +226,8 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "A mercearia: comparaçêo de frameworks", "href": "https://linnoff88-dev.github.io/ "icone": "lista" },
-        { "t": "Como construir o seu assistente", "href": "https://linnoff88-dev.github.io/ "icone": "arquivo" },
+        { "t": "A mercearia: comparaçêo de frameworks", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "lista" },
+        { "t": "Como construir o seu assistente", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "arquivo" },
         { "t": "exemplo-jarvis no repositório", "href": "https://github.com/linnoff88-dev/intelecto/tree/main/exemplo-jarvis", "icone": "git" }
       ]
     }

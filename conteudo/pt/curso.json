@@ -1,12 +1,12 @@
 {
   "id": "do-chat-ao-agente-jarvis-v72",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/
+  "url": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
   "nome": "O seu Jarvis",
   "sub": "Degrau 2 · Do chat ao agente",
   "volta": {
     "t": "Visêo geral da formaçêo",
-    "href": "https://linnoff88-dev.github.io/
+    "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
   },
   "lado_card": {
     "rot": "Prática deste degrau",
@@ -15,7 +15,7 @@
     "link": "Abrir a lista da sequência 2",
     "href": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/02-jarvis.md", "href_en": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/02-jarvis.md", "href_es": "https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/02-jarvis.md"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/ chat ao agente: visêo geral</a> · <a href=\"https://eventos.ARCKHÉ.pro/jarvis/\">eventos.ARCKHÉ.pro/jarvis</a> · <a href=\"https://linnoff88-dev.github.io/ · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/325-do-chat-ao-agente-degrau-2-o-seu-jarvis-com-memoria-no-telegram-intelecto/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ chat ao agente: visêo geral</a> · <a href=\"https://eventos.ARCKHÉ.pro/jarvis/\">eventos.ARCKHÉ.pro/jarvis</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/325-do-chat-ao-agente-degrau-2-o-seu-jarvis-com-memoria-no-telegram-intelecto/\">Ficha completa deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender inteligência artificial</a>",
   "videos": {
     "intelecto-estrutura": {
       "titulo": "INTELECTO: as 7 peças de um agente de IA",
@@ -23,7 +23,7 @@
       "mp4": "https://github.com/linnoff88-dev/intelecto-estrutura/releases/download/video-v2.0.0/intelecto-estrutura-completo-16x9.mp4",
       "vtt": "assets/vtt/intelecto-estrutura.vtt",
       "poster": "assets/img/intelecto-estrutura.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"mp4": "https://github.com/linnoff88-dev/intelecto-estrutura/releases/download/video-v2.0.0/intelecto-estrutura-completo-16x9-en.mp4", "vtt": "assets/vtt/intelecto-estrutura-en.vtt", "duracao": "5 min 55 s", "pagina": "https://linnoff88-dev.github.io/ "es": {"mp4": "https://github.com/linnoff88-dev/intelecto-estrutura/releases/download/video-v2.0.0/intelecto-estrutura-completo-16x9-es.mp4", "vtt": "assets/vtt/intelecto-estrutura-es.vtt", "duracao": "6 min 38 s", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "idiomas": {"en": {"mp4": "https://github.com/linnoff88-dev/intelecto-estrutura/releases/download/video-v2.0.0/intelecto-estrutura-completo-16x9-en.mp4", "vtt": "assets/vtt/intelecto-estrutura-en.vtt", "duracao": "5 min 55 s", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "es": {"mp4": "https://github.com/linnoff88-dev/intelecto-estrutura/releases/download/video-v2.0.0/intelecto-estrutura-completo-16x9-es.mp4", "vtt": "assets/vtt/intelecto-estrutura-es.vtt", "duracao": "6 min 38 s", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
     },
     "intelecto-instalacao": {
       "titulo": "INTELECTO: instale o seu Jarvis",
@@ -31,7 +31,7 @@
       "mp4": "https://github.com/linnoff88-dev/intelecto-instalacao/releases/download/video-v2.0.0/intelecto-instalacao-completo-16x9.mp4",
       "vtt": "assets/vtt/intelecto-instalacao.vtt",
       "poster": "assets/img/intelecto-instalacao.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/intelecto-instalacao-en.vtt"}, "es": {"vtt": "assets/vtt/intelecto-instalacao-es.vtt"}}
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "idiomas": {"en": {"vtt": "assets/vtt/intelecto-instalacao-en.vtt"}, "es": {"vtt": "assets/vtt/intelecto-instalacao-es.vtt"}}
     },
     "seq2-jarvis": {
       "titulo": "Crie o seu Jarvis",
@@ -39,7 +39,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-seq2-jarvis-16x9.mp4",
       "vtt": "assets/vtt/seq2-jarvis.vtt",
       "poster": "assets/img/seq2-jarvis.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/seq2-jarvis-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/seq2-jarvis-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "idiomas": {"en": {"vtt": "assets/vtt/seq2-jarvis-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "es": {"vtt": "assets/vtt/seq2-jarvis-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
     },
     "jornada-ia": {
       "titulo": "Do chat ao agente: a visêo geral",
@@ -47,7 +47,7 @@
       "mp4": "https://github.com/linnoff88-dev/jornada-agentes/releases/download/video-v2.0.0/jornada-jornada-ia-16x9.mp4",
       "vtt": "assets/vtt/jornada-ia.vtt",
       "poster": "assets/img/jornada-ia.jpg",
-      "pagina": "https://linnoff88-dev.github.io/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/
+      "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "idiomas": {"en": {"vtt": "assets/vtt/jornada-ia-en.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "es": {"vtt": "assets/vtt/jornada-ia-es.vtt", "pagina": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
     }
   },
   "inicio": {
@@ -57,7 +57,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver a visêo geral da formaçêo",
-      "href": "https://linnoff88-dev.github.io/
+      "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/
     },
     "capa_alt": "Mesa escura com celular aberto numa conversa, notebook com terminal e caderno: o assistente pessoal construído por você.",
     "numeros": [

@@ -238,8 +238,8 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso INTELECTO: fundamentos de segurança para IA", "href": "https://linnoff88-dev.github.io/ "icone": "escudo" },
-        { "t": "Curso INTELECTO: prompt injection e defesas", "href": "https://linnoff88-dev.github.io/ "icone": "cadeado" }
+        { "t": "Curso INTELECTO: fundamentos de segurança para IA", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "escudo" },
+        { "t": "Curso INTELECTO: prompt injection e defesas", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "cadeado" }
       ]
     }
   ]

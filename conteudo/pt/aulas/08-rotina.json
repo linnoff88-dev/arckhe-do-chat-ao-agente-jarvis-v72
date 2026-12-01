@@ -225,9 +225,9 @@
       "tipo": "links",
       "titulo": "Próximos passos",
       "links": [
-        { "t": "Voltar à visêo geral da formaçêo Do chat ao agente", "href": "https://linnoff88-dev.github.io/ "icone": "camadas" },
-        { "t": "Degrau 3: dez tarefas e vá dormir (filas)", "href": "https://linnoff88-dev.github.io/ "icone": "fila" },
-        { "t": "Curso INTELECTO: deploy, monitoramento e evoluçêo", "href": "https://linnoff88-dev.github.io/ "icone": "nuvem" },
+        { "t": "Voltar à visêo geral da formaçêo Do chat ao agente", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "camadas" },
+        { "t": "Degrau 3: dez tarefas e vá dormir (filas)", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "fila" },
+        { "t": "Curso INTELECTO: deploy, monitoramento e evoluçêo", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "nuvem" },
         { "t": "Área JARVIS no Eventos", "href": "https://eventos.ARCKHÉ.pro/jarvis/", "icone": "cerebro" }
       ]
     }

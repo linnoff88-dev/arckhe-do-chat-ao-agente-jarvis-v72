@@ -208,7 +208,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso INTELECTO: identidade e personalidade", "href": "https://linnoff88-dev.github.io/ "icone": "lista" },
+        { "t": "Curso INTELECTO: identidade e personalidade", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "lista" },
         { "t": "Os quatro arquivos do exemplo-jarvis", "href": "https://github.com/linnoff88-dev/intelecto/tree/main/exemplo-jarvis/workspace", "icone": "pasta" }
       ]
     }

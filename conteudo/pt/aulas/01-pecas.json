@@ -241,7 +241,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "INTELECTO: página do projeto", "href": "https://linnoff88-dev.github.io/ "icone": "cerebro" },
+        { "t": "INTELECTO: página do projeto", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "cerebro" },
         { "t": "Repositório do INTELECTO", "href": "https://github.com/linnoff88-dev/intelecto", "icone": "git" },
         { "t": "Área JARVIS no Eventos", "href": "https://eventos.ARCKHÉ.pro/jarvis/", "icone": "camadas" }
       ]

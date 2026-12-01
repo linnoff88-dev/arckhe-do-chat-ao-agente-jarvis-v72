@@ -212,7 +212,7 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Curso INTELECTO: memória e conhecimento", "href": "https://linnoff88-dev.github.io/ "icone": "memoria" },
+        { "t": "Curso INTELECTO: memória e conhecimento", "href": "https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/ "icone": "memoria" },
         { "t": "SQLite FTS5 (documentaçêo)", "href": "https://www.sqlite.org/fts5.html", "icone": "lupa" }
       ]
     }
