@@ -28,7 +28,7 @@ HTML estático, sem build e sem backend. O progresso fica só no navegador de qu
 
 Vídeos já publicados: [as 7 peças](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/), [instale o seu Jarvis](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/) e a série [jornada-agentes](https://github.com/linnoff88-dev/arckhe-jornada-agentes) (release `video-v2.0.0`). Exercícios originais em `jornada-agentes/exercicios/02-jarvis.md`.
 
-Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72)
+Conteúdo aberto e gratuito · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-do-chat-ao-agente-jarvis-v72/)
 
 ## Mais no ARCKHÉ AI
 
